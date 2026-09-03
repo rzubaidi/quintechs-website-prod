@@ -1,1252 +1,344 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<title>Quintechs</title>
-        <link rel="icon" href="img/QUINTECHS LOGO.png" type="image/png">
-		<meta charset="UTF-8">
-	    <meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quintechs — Microsoft Dynamics 365 &amp; Power Platform Partner</title>
+<meta name="description" content="Quintechs Information Technology is a Microsoft Partner delivering Dynamics 365, Power Platform and cloud solutions — consulting, ERP implementation and long-term support across the Middle East, GCC and beyond.">
+<link rel="icon" href="img/favicon-1730836271365.png">
+<meta property="og:title" content="Quintechs — Driving Your Digital Success">
+<meta property="og:description" content="Microsoft Partner delivering Dynamics 365, Power Platform and cloud solutions.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.quintechs.com/">
+<meta property="og:image" content="img/QUINTECHS LOGO.png">
+<link rel="stylesheet" href="css/quintechs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-	    <link rel="stylesheet" href="css/bootstrap.min.css">
-		<link rel="stylesheet" href="css/ionicons.min.css">
-		<link rel="stylesheet" href="css/font-awesome.min.css">
-		<link rel="stylesheet" href="css/owl.carousel.css">
-		<link rel="stylesheet" href="css/owl.theme.css">
-		<link rel="stylesheet" href="css/owl.transitions.css">
-	    <link rel="stylesheet" href="css/animate.css">
-	    <link rel="stylesheet" href="css/custom.css">
-
-	    <script src="js/jquery.min.js"></script>
-	    <script src="js/bootstrap.min.js"></script>
-	    <script src="js/owl.carousel.min.js"></script>
-	    <script src="js/isotope.pkgd.min.js"></script>
-		<script src="js/script.js"></script>
-		<script src="js/wow.min.js"></script>
-		<script src="js/jquery.actual.min.js"></script>
-
-        <style>
-            /* Basic reset to ensure full width */
-            html, body {
-                margin: 0;
-                padding: 0;
-                width: 100%;
-                overflow-x: hidden; /* Prevent horizontal scrollbar from appearing due to minor layout issues */
-            }
-
-            .fa-lightbulb-o {
-                color: orange !important; /* Changed lightbulb icon color to orange */
-            }
-            .fa-desktop {
-                color: green !important; /* Changed desktop icon color to green */
-            }
-			.fa-cloud {
-                color: blueviolet !important; /* Changed desktop icon color to blueviolet */
-
-			}
-            .fa-life-ring {
-                color: red !important; /* Changed life-ring icon color to red */
-            }
-			/* Updated style for the logo container */
-            .navbar-brand {
-                display: flex; /* Use flexbox to align items */
-                align-items: center; /* Vertically center the items */
-                text-decoration: none; /* Remove underline from the link if it appears */
-            }
-            .navbar-brand img {
-                height: 50px;
-                margin-top: -5px; /* Keep this if it's needed for overall vertical positioning within the navbar */
-                margin-right: 10px; /* Add some space between the logo and the text */
-            }
-
-            /* --- Styles for "Projects" section --- */
-            #project-logos-section {
-                padding: 60px 0; /* Add some padding above and below the section */
-                background-color: #f9f9f9; /* Optional: light background color */
-            }
-
-            .project-logos-container {
-                width: 100%;
-                overflow: hidden; /* Hide overflow outside the container */
-                white-space: nowrap; /* Prevent images from wrapping to the next line */
-                box-sizing: border-box; /* Include padding and border in the element's total width and height */
-            }
-
-            .project-logos-strip {
-                display: inline-block; /* Allow the strip to be wider than its parent */
-                animation: scrollLogos 80s linear infinite; /* Apply the scrolling animation */
-            }
-
-            .project-logos-strip:hover {
-                animation-play-state: paused; /* Pause the animation on hover */
-            }
-
-            .project-logo {
-                height: 80px; /* Adjust as needed */
-                margin: 0 30px; /* Space between logos */
-                vertical-align: middle; /* Align logos vertically in the middle */
-                display: inline-block; /* Ensure images are treated as inline blocks for horizontal alignment */
-                filter: grayscale(100%); /* Gray out the images */
-                transition: filter 0.5s ease-in-out; /* Smooth transition for hover effect */
-            }
-
-            .project-logo:hover {
-                filter: grayscale(0%); /* Show color on hover */
-            }
-
-            @keyframes scrollLogos {
-                0% {
-                    transform: translateX(0);
-                }
-                100% {
-                    /* Translate by half the strip's width to create a continuous loop.
-                       This works because the strip contains two sets of the 14 projects. */
-                    transform: translateX(-50%); 
-                }
-            }
-            /* --- End of Styles for "Projects" section --- */
-
-            /* --- Styles for Footer --- */
-            #footer {
-                background-color: #000; /* Dark background color */
-                color: #f0f0f0; /* Light text color */
-                padding: 20px 0; /* Add some padding */
-                width: 100%; /* Ensure it spans the full width of its parent */
-                box-sizing: border-box; /* Include padding in the element's total width */
-                margin: 0; /* Remove any potential default margins */
-            }
-            #footer .logo h1 {
-                color: #f0f0f0; /* Ensure the "Quintechs" text is visible */
-            }
-            #footer .copyright p {
-                color: #ccc; /* Slightly lighter color for copyright text */
-            }
-            /* Custom rule to remove padding from columns within the footer */
-            #footer .row [class*="col-"] {
-                padding-left: 0;
-                padding-right: 0;
-            }
-            /* --- End of Styles for Footer --- */
-        </style>
-	</head>
-
-	<body>
-		<div id="wrapper">
-			<div id="overlay-1">
-				<section id= "navigation">
-					<nav class="navbar navbar-default navbar-fixed-top" role="navigation">
-	  					<div class="container-fluid">
-	    					<div class="navbar-header">
-    							<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-        							<span class="ion-navicon"></span>
-    							</button>
-    							<a class="navbar-brand" href="#">
-        							<img src="img/QUINTECHS LOGO.png" alt="QUINTECHS Logo">
-        							Quintechs
-    							</a>
-							</div>
-	    					<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-		      					<ul class="nav navbar-nav navbar-right">
-		      						<li><a href="#about">About Us</a></li>
-		      						<li><a href="#our_service">Our Services</a></li>
-								<li><a href="#our_products">Our Products</a></li>
-		        					<li><a href="#team">Technologies</a></li>
-		        					<li style="display: none;"><a href="#portfolio">Portfolio</a></li>
-		        					<li style="display: none;"><a href="#price_table">Price Table</a></li>
-		        					<li style="display: none;"><a href="#blog">Blog</a></li>
-		        					<li style="display: none;"><a href="#testimonial">Testimonials</a></li>
-		        					<li><a href="#contact">Contact us</a></li>
-							    </ul>
-	    					</div>	</div>	</nav>	</section>	<section id="starting">
-					<div class="text-center starting-text">
-						<h1 class="rene">QUINTECHS</h1>
-						<h2>Driving Your Digital Success</h2>
-					</div>
-				</section>
-				<div id="bottom" class="bottom text-center">
-			        <a href="#about"><i class="ion-ios7-arrow-down"></i></a>
-			    </div>
-			</div></div>	<section id="about">
-			<div class="container">
-				<div class="row text-center" id="heading">
-					<div class="col-md-6 col-md-offset-3" id="heading-text">
-						<h3>About Us</h3>
-	                	<p>Microsoft Partner</p>
-	                	<hr class="full">
-	                	<br/>
-					</div>
-				</div>	<div class="row about-us-text">
-					<div class="col-md-8 col-md-offset-2">
-						<p class="text-center">
-							Quintechs Information Technology is dedicated to Microsoft's mission, delivering innovative solutions to revolutionize modern business. Founded in 2021 in Illinois, USA, we empower organizations through digital transformation by leveraging our expertise in the latest technologies. Our focus is on understanding customer needs to provide effective digital solutions with measurable results.
-
-
-						</p>
-					</div>
-				</div>	<div class="row main_content">
-					<div class="col-md-4" data-wow-delay="0.1s">
-						<figure>
-							<img class="pro img-responsive center-block" src="img/icons8-microsoft-96.svg">
-						</figure>
-						<h5 class="text-center">Microsoft Partner</h5>
-						<div class="row">
-							<div class="col-xs-12 text-center" style="border-right: 1px solid #f4f4f4; display: none;">
-                                <div style="display: inline; width: 60px; height: 60px;">
-                                    <input type="text" class="knob" data-readonly="true" value="90" data-width="60" data-height="60" data-fgcolor="#39CCCC" readonly="readonly" style="width: 34px; height: 20px; position: absolute; vertical-align: middle; margin-top: 20px; margin-left: -47px; border: 0px; font-weight: bold; font-style: normal; font-variant: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Arial; text-align: center; /* color: rgb(57, 204, 204); */ padding: 0px; -webkit-appearance: none; background: none;">
-                                </div>
-                            </div>	</div>	</div>	<div class="col-md-4" data-wow-delay="0.1s">
-						<figure>
-							<img class="pro img-responsive center-block" src="img/Finance+Operations_scalable.svg">
-						</figure>
-						<h5 class="text-center">Microsoft Dynamics 365</h5>
-						<div class="row">
-							<div class="col-xs-12 text-center" style="border-right: 1px solid #f4f4f4; display: none;">
-	                            <div style="display: inline; width: 60px; height: 60px;">  	
-	                            	<input type="text" class="knob" data-readonly="true" value="80" data-width="60" data-height="60" data-fgcolor="#39CCCC" readonly="readonly" style="width: 34px; height: 20px; position: absolute; vertical-align: middle; margin-top: 20px; margin-left: -47px; border: 0px; font-weight: bold; font-style: normal; font-variant: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Arial; text-align: center; /* color: rgb(57, 204, 204); */ padding: 0px; -webkit-appearance: none; background: none;">
-	                            </div>
-	                        </div>	</div>	</div>	<div class="col-md-4" data-wow-delay="0.1s">
-						<figure>
-							<img class="pro img-responsive center-block" src="img/PowerPlatform_scalable.svg">
-						</figure>
-						<h5 class="text-center">Microsoft Power Platform</h5>
-						<div class="row">
-							<div class="col-xs-12 text-center" style="border-right: 1px solid #f4f4f4; display: none;">
-	                            <div style="display: inline; width: 60px; height: 60px;">
-	                                <input type="text" class="knob" data-readonly="true" value="75" data-width="60" data-height="60" data-fgcolor="#39CCCC" readonly="readonly" style="width: 34px; height: 20px; position: absolute; vertical-align: middle; margin-top: 20px; margin-left: -47px; border: 0px; font-weight: bold; font-style: normal; font-variant: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-family: Arial; text-align: center; /* color: rgb(57, 204, 204); */ padding: 0px; -webkit-appearance: none; background: none;">
-	                        	</div>	
-	                    	</div>	</div>	</div>	</div>
-                <div class="row text-center" style="margin-top: 30px; margin-bottom: 30px;">
-                    <div class="col-md-12">
-                        <a class="btn btn-primary btn-lg" href="https://marketplace.microsoft.com/en-us/marketplace/partner-dir/2f887acf-d89c-4740-bc62-e2f9807ab0a8/overview" target="_blank">
-                            <i class="fa fa-handshake-o"></i> View Our Microsoft Partner Profile
-                        </a>
-                    </div>
-                </div>
-                <div class="row text-center" id="project-logos-section">
-                    <div class="col-md-12">
-                        <h3>Projects</h3> 
-                        <hr class="full">
-                        <br/>
-                        <div class="project-logos-container">
-                            <div class="project-logos-strip">
-                                <div class="project-logos-strip">
-    								<div class="project-logos-strip">
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project1.png" alt="Project 1" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project2.png" alt="Project 2" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project3.png" alt="Project 3" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project4.png" alt="Project 4" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project5.png" alt="Project 5" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project6.png" alt="Project 6" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project7.png" alt="Project 7" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project8.png" alt="Project 8" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project9.png" alt="Project 9" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project10.png" alt="Project 10" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project11.png" alt="Project 11" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project12.png" alt="Project 12" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project13.png" alt="Project 13" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project14.png" alt="Project 14" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project1.png" alt="Project 1" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project2.png" alt="Project 2" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project3.png" alt="Project 3" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project4.png" alt="Project 4" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project5.png" alt="Project 5" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project6.png" alt="Project 6" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project7.png" alt="Project 7" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project8.png" alt="Project 8" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project9.png" alt="Project 9" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project10.png" alt="Project 10" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project11.png" alt="Project 11" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project12.png" alt="Project 12" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project13.png" alt="Project 13" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project14.png" alt="Project 14" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project1.png" alt="Project 1" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project2.png" alt="Project 2" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project3.png" alt="Project 3" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project4.png" alt="Project 4" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project5.png" alt="Project 5" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project6.png" alt="Project 6" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project7.png" alt="Project 7" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project8.png" alt="Project 8" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project9.png" alt="Project 9" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project10.png" alt="Project 10" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project11.png" alt="Project 11" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project12.png" alt="Project 12" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project13.png" alt="Project 13" class="project-logo"></a>
-										<a href="projects.html" target="_blank"><img src="img/Projects/Project14.png" alt="Project 14" class="project-logo"></a>
-									</div>
-								</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="row about-us-text"> </div>
-			</div>	</section>	<section id="our_service">
-			<div class="container">
-				<div class="row text-center" id= "heading">
-	        		<div class="col-md-6 col-md-offset-3" id= "heading-text">
-	        			<h3>Our Services</h3>
-	                	<p>Optimize your business, increase profits, and reduce operating costs.</p>
-	                	<hr class="full">
-	                	<br/>
-	        		</div>
-		        </div>
-			    <div class="main_content">
-				    <div class="services">
-			        	<div class="row">
-			        		<div class="col-sm-6 service"> <div class="service-icon text-center">
-			        				<i class="fa fa-lightbulb-o fa-5x"></i>
-			        			</div>
-			        			<div class="about-service">
-			        				<h3 class="text-center">Consultation Services</h3>
-			        				<p class="text-center">
-			        					Leverage our expert advice to refine your strategies, optimize operations, and achieve your business objectives.
-			        				</p>
-			        			</div>
-			        		</div>	<div class="col-sm-6 service"> <div class="service-icon text-center">
-			        				<i class="fa fa-desktop fa-5x"></i>
-			        			</div>
-			        			<div class="about-service">
-			        				<h3 class="text-center">ERP Implementation Services</h3>
-			        				<p class="text-center">
-											Streamline your business processes with our comprehensive ERP implementation, ensuring seamless integration and improved efficiency
-									</p>
-			        			</div>
-			        		</div>	</div>	<div class="row">
-			        		<div class="col-sm-6 service"> <div class="service-icon text-center">
-			        				<i class="fa fa-cloud fa-5x"></i>
-			        			</div>
-			        			<div class="about-service">
-			        				<h3 class="text-center">Cloud Services</h3>
-			        				<p class="text-center">
-			        					Harness the power of cloud with our Azure and PowerPlatform integration, building robust and scalable solutions for your enterprise.
-			        				</p>
-			        			</div>
-			        		</div>	<div class="col-sm-6 service"> <div class="service-icon text-center">
-			        				<i class="fa fa-life-ring fa-5x"></i>
-			        			</div>
-			        			<div class="about-service">
-			        				<h3 class="text-center">Support Services</h3>
-			        				<p class="text-center">
-										Ensure long-term success with our dedicated support and post-implementation services, providing ongoing assistance and optimization.			        				</p>
-			        			</div>
-			        		</div>
-                            <div class="col-sm-4 service" style="display: none;">
-			        			<div class="service-icon text-center">
-			        				<i class="fa fa-lightbulb-o fa-5x"></i>
-			        			</div>
-			        			<div class="about-service">
-			        				<h3 class="text-center">Creative Ideas</h3>
-			        				<p class="text-center">
-			        					Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-			                       		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-			                       		quis nostrud 
-			        				</p>
-			        			</div>
-			        		</div>
-                            <div class="col-sm-4 service" style="display: none;">
-			        			<div class="service-icon text-center">
-			        				<i class="fa fa-stack-overflow fa-5x"></i>
-			        			</div>
-			        			<div class="about-service">
-			        				<h3 class="text-center">Support</h3>
-			        				<p class="text-center">
-			        					Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-			                       		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-			                       		quis nostrud 
-			        				</p>
-			        			</div>
-			        		</div>	</div>	</div>	</div>	</div>	</section>	
-                    
-<section id="our_products">
+<header class="site-header">
   <div class="container">
-    <div class="row text-center" id="heading">
-      <div class="col-md-6 col-md-offset-3" id="heading-text">
-        <h3>Our Products</h3>
-        <p>Innovative solutions built on Microsoft Dynamics 365.</p>
-        <hr class="full">
-        <br/>
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <img src="img/QUINTECHS LOGO.png" alt="">
+        <span>Quintechs</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#technologies">Technologies</a></li>
+        <li><a href="projects.html">Clients</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="mobile-cta"><a class="btn btn-primary btn-sm" href="#" data-open-demo>Request a demo</a></li>
+      </ul>
+      <div class="nav-cta"><a class="btn btn-primary btn-sm" href="#" data-open-demo>Request a demo</a></div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <span class="pill"><img src="img/icons8-microsoft-96.svg" alt="">Microsoft Partner</span>
+        <h1>Driving your <span class="accent">digital success</span></h1>
+        <p>We implement Microsoft Dynamics 365, Power Platform and cloud solutions that turn everyday business processes into measurable results — from first consultation to long-term support.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#products">Explore our products</a>
+          <a class="btn btn-ghost" href="#contact">Talk to our team</a>
+        </div>
       </div>
     </div>
-
-    <div class="row main_content">
-      <div class="col-md-6" data-wow-delay="0.1s">
-        <div class="service-icon text-center">
-          <i class="fa fa-users fa-5x" style="color:#0078D7;"></i>
-        </div>
-        <h4 class="text-center">MEA HR and Payroll</h4>
-        <p class="text-center">
-          MEA HR and Payroll is a comprehensive solution for Microsoft Dynamics 365 that simplifies HR and payroll management across the Middle East and GCC region. It automates salary processing, attendance tracking, and compliance with regional labor and tax laws, giving organizations efficiency, accuracy, and control over workforce operations.
-        </p>
-	    <p class="text-center"><a class="btn btn-primary" href="meahrpayroll.html" target="_blank">Learn more</a></p>
-	 </div>
-
-     <div class="col-md-6" data-wow-delay="0.3s">
-        <div class="service-icon text-center">
-            <i class="fa fa-qrcode fa-5x" style="color:#0078D7;"></i>
-        </div>
-        <h4 class="text-center">Jordan Tax Connector</h4>
-        <p class="text-center">
-            We provide a custom solution based on Microsoft Dynamics 365 Finance & Operations to seamlessly sync e-invoices with the Jordan Income and Sales Tax Department (ISTD). This solution ensures full compliance with local regulations, including the automatic generation and integration of required QR codes for all invoices.
-        </p>
-        <p class="text-center">
-            
-        </p>
+    <div class="container">
+      <div class="hero-stats">
+        <div><b>2021</b><span>Founded in Illinois, USA</span></div>
+        <div><b>16</b><span>Global companies worked with</span></div>
+        <div><b>7</b><span>MEA &amp; GCC countries supported</span></div>
+        <div><b>2</b><span>Offices — Amman &amp; Illinois</span></div>
       </div>
+    </div>
+  </section>
 
+  <!-- ============ TRUST BAR ============ -->
+  <section class="section section--tight" aria-label="Clients">
+    <div class="container">
+      <p class="muted" style="text-align:center;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:1.8rem">Trusted on projects with</p>
+    </div>
+    <div class="marquee">
+      <div class="marquee__track">
+        <img src="img/Projects/Project1.png" alt="Mawarid"><img src="img/Projects/Project2.png" alt="Nissan"><img src="img/Projects/Project3.png" alt="Origin Enterprises"><img src="img/Projects/Project4.png" alt="Ezdan Holding"><img src="img/Projects/Project5.png" alt="Al Fardan Jewellery"><img src="img/Projects/Project6.png" alt="Sonova"><img src="img/Projects/Project7.png" alt="Majid Al Futtaim"><img src="img/Projects/Project8.png" alt="The Royal Mint"><img src="img/Projects/Project9.png" alt="Bakkavor"><img src="img/Projects/Project10.png" alt="Al Rajhi United"><img src="img/Projects/Project11.png" alt="Tivoli Group"><img src="img/Projects/Project12.png" alt="Games Workshop"><img src="img/Projects/Project13.png" alt="Park Group"><img src="img/Projects/Project14.png" alt="Pinewood"><img src="img/Projects/Project15.png" alt="Seder Group"><img src="img/Projects/Project16.png" alt="Deraah Store">
+        <img src="img/Projects/Project1.png" alt="" aria-hidden="true"><img src="img/Projects/Project2.png" alt="" aria-hidden="true"><img src="img/Projects/Project3.png" alt="" aria-hidden="true"><img src="img/Projects/Project4.png" alt="" aria-hidden="true"><img src="img/Projects/Project5.png" alt="" aria-hidden="true"><img src="img/Projects/Project6.png" alt="" aria-hidden="true"><img src="img/Projects/Project7.png" alt="" aria-hidden="true"><img src="img/Projects/Project8.png" alt="" aria-hidden="true"><img src="img/Projects/Project9.png" alt="" aria-hidden="true"><img src="img/Projects/Project10.png" alt="" aria-hidden="true"><img src="img/Projects/Project11.png" alt="" aria-hidden="true"><img src="img/Projects/Project12.png" alt="" aria-hidden="true"><img src="img/Projects/Project13.png" alt="" aria-hidden="true"><img src="img/Projects/Project14.png" alt="" aria-hidden="true"><img src="img/Projects/Project15.png" alt="" aria-hidden="true"><img src="img/Projects/Project16.png" alt="" aria-hidden="true">
+      </div>
+    </div>
+    <div class="container" style="text-align:center;margin-top:2rem">
+      <a class="arrow-link" href="projects.html">See all client projects</a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section--alt" id="about">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow">About us</span>
+          <h2>A Microsoft-first partner for modern business</h2>
+          <p class="lead">Quintechs Information Technology is dedicated to Microsoft's mission, delivering innovative solutions to revolutionise modern business.</p>
+          <p>Founded in 2021 in Illinois, USA, we empower organisations through digital transformation by leveraging our expertise in the latest technologies. Our focus is on understanding customer needs, so we can provide effective digital solutions with measurable results.</p>
+          <div class="btn-row" style="margin-top:1.6rem">
+            <a class="btn btn-primary" href="https://marketplace.microsoft.com/en-us/marketplace/partner-dir/2f887acf-d89c-4740-bc62-e2f9807ab0a8/overview" target="_blank" rel="noopener">View our Microsoft Partner profile</a>
+          </div>
+        </div>
+        <div class="badge-stack reveal">
+          <div class="badge-row">
+            <img src="img/icons8-microsoft-96.svg" alt="">
+            <div><b>Microsoft Partner</b><span>Listed in the Microsoft partner directory</span></div>
+          </div>
+          <div class="badge-row">
+            <img src="img/Finance+Operations_scalable.svg" alt="">
+            <div><b>Microsoft Dynamics 365</b><span>Finance, Supply Chain, Commerce &amp; Business Central</span></div>
+          </div>
+          <div class="badge-row">
+            <img src="img/PowerPlatform_scalable.svg" alt="">
+            <div><b>Microsoft Power Platform</b><span>Power BI, Power Apps &amp; Power Automate</span></div>
+          </div>
+          <div class="badge-row">
+            <img src="img/Dataverse_scalable.svg" alt="">
+            <div><b>Azure &amp; Dataverse</b><span>Cloud foundations, integrations and data services</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">Our services</span>
+        <h2>Optimise your business, increase profits, reduce operating costs</h2>
+        <p class="lead">Four service lines that cover the full lifecycle — from shaping the business case to keeping the system healthy years after go-live.</p>
+      </div>
+      <div class="grid grid-4 reveal">
+        <article class="card card--hover">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div>
+          <h3>Consultation services</h3>
+          <p>Leverage our expert advice to refine your strategies, optimise operations and achieve your business objectives.</p>
+        </article>
+        <article class="card card--hover">
+          <div class="card-icon card-icon--teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/></svg></div>
+          <h3>ERP implementation</h3>
+          <p>Streamline your business processes with a comprehensive Dynamics 365 implementation, ensuring seamless integration and improved efficiency.</p>
+        </article>
+        <article class="card card--hover">
+          <div class="card-icon card-icon--cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .5-8.97 6 6 0 0 0-11.64-1.5A4.25 4.25 0 0 0 6.5 19z"/></svg></div>
+          <h3>Cloud services</h3>
+          <p>Harness the power of the cloud with Azure and Power Platform integration, building robust and scalable solutions for your enterprise.</p>
+        </article>
+        <article class="card card--hover">
+          <div class="card-icon card-icon--orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="m14.5 9.5 3.2-3.2M6.3 17.7l3.2-3.2M14.5 14.5l3.2 3.2M6.3 6.3l3.2 3.2"/></svg></div>
+          <h3>Support services</h3>
+          <p>Ensure long-term success with dedicated support and post-implementation services, providing ongoing assistance and optimisation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTS ============ -->
+  <section class="section section--alt" id="products">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">Our products</span>
+        <h2>Solutions we built on Dynamics 365</h2>
+        <p class="lead">Ready-made extensions for the regulatory and operational realities of the Middle East.</p>
+      </div>
+      <div class="grid grid-2 reveal">
+        <article class="product-card">
+          <div class="product-card__top"></div>
+          <div class="product-card__body">
+            <div class="tag-row">
+              <span class="tag">Dynamics 365 F&amp;O</span><span class="tag">HR</span><span class="tag">Payroll</span>
+            </div>
+            <h3>MEA HR and Payroll</h3>
+            <p>A comprehensive solution for Microsoft Dynamics 365 that simplifies HR and payroll management across the Middle East and GCC region. It automates salary processing, attendance tracking and compliance with regional labour and tax laws, giving organisations efficiency, accuracy and control over workforce operations.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="meahrpayroll.html">Learn more</a>
+              <a class="btn btn-outline btn-sm" href="#" data-open-demo>Request a demo</a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__top"></div>
+          <div class="product-card__body">
+            <div class="tag-row">
+              <span class="tag">Dynamics 365 F&amp;O</span><span class="tag">e-Invoicing</span><span class="tag">Jordan ISTD</span>
+            </div>
+            <h3>Jordan Tax Connector</h3>
+            <p>A custom solution based on Microsoft Dynamics 365 Finance &amp; Operations that seamlessly syncs e-invoices with the Jordan Income and Sales Tax Department (ISTD). It ensures full compliance with local regulations, including automatic generation and integration of the required QR codes on all invoices.</p>
+            <div class="btn-row">
+              <a class="btn btn-outline btn-sm" href="#contact">Contact us about this</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECHNOLOGIES ============ -->
+  <section class="section" id="technologies">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">Technologies</span>
+        <h2>Empowered by Microsoft Business Applications</h2>
+        <p class="lead">The platforms we design, implement and support day to day.</p>
+      </div>
+      <div class="tech-grid reveal">
+        <article class="tech">
+          <img src="img/BusinessCentral_scalable.svg" alt="">
+          <h3>Dynamics 365 Business Central</h3>
+          <p>Manage financials, sales, service and operations in one all-in-one business management solution.</p>
+        </article>
+        <article class="tech">
+          <img src="img/Finance_scalable.svg" alt="">
+          <h3>Dynamics 365 Finance</h3>
+          <p>Gain real-time financial insight and automate processes for faster, better decisions.</p>
+        </article>
+        <article class="tech">
+          <img src="img/SupplyChainManagement_scalable.svg" alt="">
+          <h3>Dynamics 365 Supply Chain</h3>
+          <p>Optimise supply chain operations end to end, from planning through to fulfilment.</p>
+        </article>
+        <article class="tech">
+          <img src="img/Commerce_scalable.svg" alt="">
+          <h3>Dynamics 365 Commerce</h3>
+          <p>Deliver seamless, personalised shopping experiences across every channel.</p>
+        </article>
+        <article class="tech">
+          <img src="img/PowerBI_scalable.svg" alt="">
+          <h3>Power BI</h3>
+          <p>Turn data into rich, interactive visualisations for powerful business intelligence.</p>
+        </article>
+        <article class="tech">
+          <img src="img/PowerApps_scalable.svg" alt="">
+          <h3>Power Apps</h3>
+          <p>Build custom business apps that streamline operations and lift productivity.</p>
+        </article>
+        <article class="tech">
+          <img src="img/PowerAutomate_scalable.svg" alt="">
+          <h3>Power Automate</h3>
+          <p>Automate repetitive tasks and workflows across applications and services.</p>
+        </article>
+        <article class="tech">
+          <img src="img/Dataverse_scalable.svg" alt="">
+          <h3>Dataverse &amp; Azure</h3>
+          <p>Secure, scalable data foundations and integrations behind every solution we ship.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Contact us</span>
+          <h2>Let's talk about your next step</h2>
+          <p class="lead" style="margin-bottom:2rem">Tell us where your processes hurt and we will tell you, honestly, whether Dynamics 365 is the right answer.</p>
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
+              <div><b>Email</b><a href="mailto:info@quintechs.com">info@quintechs.com</a></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h3.5l2 5-2.5 1.5a12 12 0 0 0 5.5 5.5L15 12.5l5 2V18a2.5 2.5 0 0 1-2.7 2.5A16.5 16.5 0 0 1 3.5 5.7 2.5 2.5 0 0 1 5 3z"/></svg>
+              <div><b>Phone</b><a href="tel:+962797226030">+962 7 9722 6030</a></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <div><b>Jordan office</b><span>1st Floor, Khalda Center, Amir Ibn Malik St., Amman</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <div><b>USA office</b><span>21263 Long View, Frankfort, IL 60423, USA</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.8c0-1.38-.03-3.16-1.98-3.16-1.98 0-2.28 1.5-2.28 3.06V21h-4z"/></svg>
+              <div><b>LinkedIn</b><a href="https://www.linkedin.com/company/quintechs/" target="_blank" rel="noopener">linkedin.com/company/quintechs</a></div>
+            </li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="cta-band">
+            <h2 style="font-size:1.6rem">Request a demo</h2>
+            <p>See MEA HR and Payroll, the Jordan Tax Connector or a Dynamics 365 process walkthrough — tailored to your organisation.</p>
+            <div class="btn-row">
+              <a class="btn btn-outline" href="#" data-open-demo>Open the request form</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="img/QUINTECHS LOGO.png" alt=""><span>Quintechs</span></a>
+        <p>Quintechs Information Technology — dedicated Microsoft Partners delivering solutions in Dynamics 365, Power Platform and cloud services to drive digital success for businesses globally.</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/quintechs/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.8c0-1.38-.03-3.16-1.98-3.16-1.98 0-2.28 1.5-2.28 3.06V21h-4z"/></svg></a>
+          <a href="https://marketplace.microsoft.com/en-us/marketplace/partner-dir/2f887acf-d89c-4740-bc62-e2f9807ab0a8/overview" target="_blank" rel="noopener" aria-label="Microsoft Partner profile"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg></a>
+          <a href="mailto:info@quintechs.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#about">About us</a></li>
+          <li><a href="index.html#services">Our services</a></li>
+          <li><a href="index.html#products">Our products</a></li>
+          <li><a href="index.html#technologies">Technologies</a></li>
+          <li><a href="projects.html">Client projects</a></li>
+          <li><a href="companydetails.html">Company information</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li>1st Floor, Khalda Center,<br>Amir Ibn Malik St., Amman, Jordan</li>
+          <li>21263 Long View, Frankfort, IL 60423, USA</li>
+          <li><a href="tel:+962797226030">+962 7 9722 6030</a></li>
+          <li><a href="mailto:info@quintechs.com">info@quintechs.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright &copy; 2025 Quintechs Information Technology. All rights reserved.</span>
+      <span class="ar">جميع الحقوق محفوظة &copy; 2025 لدى شركة الحلول الكبرى لتكنولوجيا المعلومات ذات مسؤولية محدودة</span>
     </div>
   </div>
-</section>
+</footer>
 
-<section id="team">
-    <div class="container">
-        <div class="team-members">
-            <div class="row text-center" id="heading">
-                <div class="col-md-6 col-md-offset-3" id="heading-text">
-                    <h3>Technologies</h3>
-                    <p>Empowered by a wide range of Microsoft Business Applications</p>
-                    <hr class="full">
-                    <br/>
-                </div>
-            </div>
-            <div class="row main_content">
-                <div class="col-md-4 col-sm-6 text-center">
-                    <div class="row" data-wow-delay="0.1s">
-                        <div class="col-md-8 col-md-offset-2">
-                            <img class="img-responsive center-block" src="img/BusinessCentral_scalable.svg" alt="Dynamics 365 Business Central">
-                        </div>
-                    </div>
-                    <h4 data-wow-delay="0.2s">Dynamics 365 Business Central</h4>
-                    <p class="team-member-description" data-wow-delay="0.3s">Manage your financials, sales, service, and operations with Dynamics 365 Business Central, an all-in-one business management solution.</p>
-                    <div class="row text-center" data-wow-delay="0.5s" style="display: none;">
-                        <div class="team-member-contact">
-                            <a href="#" data-toggle="tooltip" title="Learn more" class="team-facebook">
-                                <i class="fa fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6 text-center">
-                    <div class="row" data-wow-delay="0.4s">
-                        <div class="col-md-8 col-md-offset-2">
-                            <img class="img-responsive center-block" src="img/Finance_scalable.svg" alt="Dynamics 365 Finance">
-                        </div>
-                    </div>
-                    <h4 data-wow-delay="0.5s">Dynamics 365 Finance</h4>
-                    <p class="team-member-description" data-wow-delay="0.6s">Gain real-time financial insights and automate processes with Dynamics 365 Finance for improved decision-making.</p>
-                    <div class="row text-center" data-wow-delay="0.5s" style="display: none;">
-                        <div class="team-member-contact">
-                            <a href="#" data-toggle="tooltip" title="Learn more" class="team-facebook">
-                                <i class="fa fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6 text-center">
-                    <div class="row" data-wow-delay="0.7s">
-                        <div class="col-md-8 col-md-offset-2">
-                            <img class="img-responsive center-block" src="img/SupplyChainManagement_scalable.svg" alt="Dynamics 365 Supply Chain">
-                        </div>
-                    </div>
-                    <h4 data-wow-delay="0.8s">Dynamics 365 Supply Chain</h4>
-                    <p class="team-member-description" data-wow-delay="0.9s">Optimize your supply chain operations from end to end with Dynamics 365 Supply Chain Management.</p>
-                    <div class="row text-center" data-wow-delay="0.5s" style="display: none;">
-                        <div class="team-member-contact">
-                            <a href="#" data-toggle="tooltip" title="Learn more" class="team-facebook">
-                                <i class="fa fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row main_content">
-                <div class="col-md-4 col-sm-6 text-center">
-                    <div class="row" data-wow-delay="1.0s">
-                        <div class="col-md-8 col-md-offset-2">
-                            <img class="img-responsive center-block" src="img/Commerce_scalable.svg" alt="Dynamics 365 Commerce">
-                        </div>
-                    </div>
-                    <h4 data-wow-delay="1.1s">Dynamics 365 Commerce</h4>
-                    <p class="team-member-description" data-wow-delay="1.2s">Leverage Dynamics 365 Commerce to deliver seamless, personalized shopping experiences across all channels.</p>
-                    <div class="row text-center" data-wow-delay="0.5s" style="display: none;">
-                        <div class="team-member-contact">
-                            <a href="#" data-toggle="tooltip" title="Learn more" class="team-facebook">
-                                <i class="fa fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6 text-center">
-                    <div class="row" data-wow-delay="1.3s">
-                        <div class="col-md-8 col-md-offset-2">
-                            <img class="img-responsive center-block" src="img/PowerBI_scalable.svg" alt="Power BI">
-                        </div>
-                    </div>
-                    <h4 data-wow-delay="1.4s">Power BI</h4>
-                    <p class="team-member-description" data-wow-delay="1.5s">Transform data into rich, interactive visualizations with Power BI for powerful business intelligence.</p>
-                    <div class="row text-center" data-wow-delay="0.5s" style="display: none;">
-                        <div class="team-member-contact">
-                            <a href="#" data-toggle="tooltip" title="Learn more" class="team-facebook">
-                                <i class="fa fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6 text-center">
-                    <div class="row" data-wow-delay="1.6s">
-                        <div class="col-md-8 col-md-offset-2">
-                            <img class="img-responsive center-block" src="img/PowerApps_scalable.svg" alt="Power Apps">
-                        </div>
-                    </div>
-                    <h4 data-wow-delay="1.7s">Power Apps</h4>
-                    <p class="team-member-description" data-wow-delay="1.8s">Build custom business apps with Power Apps to streamline operations and enhance productivity.</p>
-                    <div class="row text-center" data-wow-delay="0.5s" style="display: none;">
-                        <div class="team-member-contact">
-                            <a href="#" data-toggle="tooltip" title="Learn more" class="team-facebook">
-                                <i class="fa fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row main_content">
-                <div class="col-md-4 col-md-offset-4 col-sm-6 col-sm-offset-3 text-center">
-                    <div class="row" data-wow-delay="1.9s">
-                        <div class="col-md-8 col-md-offset-2">
-                            <img class="img-responsive center-block" src="img/PowerAutomate_scalable.svg" alt="Power Automate">
-                        </div>
-                    </div>
-                    <h4 data-wow-delay="2.0s">Power Automate</h4>
-                    <p class="team-member-description" data-wow-delay="2.1s">Automate repetitive tasks and workflows across applications and services with Power Automate.</p>
-                    <div class="row text-center" data-wow-delay="0.5s" style="display: none;">
-                        <div class="team-member-contact">
-                            <a href="#" data-toggle="tooltip" title="Learn more" class="team-facebook">
-                                <i class="fa fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-                <section id="portfolio" style="display: none;">
-	    	        <div class="container">
-	    		        <div class="row text-center" id="heading">
-	    			        <div class="col-md-6 col-md-offset-3" id="heading-text">
-	        			        <h3>Our Works</h3>
-	                	        <p>Take a look, Taste our cook</p>
-	                	        <hr class="full">
-	                	        <br/>
-	        		        </div>
-	    		        </div>
-	    		        <div class="main_content">
-		    		        <div class="row port">
-		    			        <div class="col-md-8 col-md-offset-2 text-center button-group" id="filters">
-		    				        <button type="button" class="btn btn-default is-checked" data-filter="*">All</button>
-		    				        <button type="button" class="btn btn-default" data-filter=".web">Web Design</button>
-		    				        <button type="button" class="btn btn-default" data-filter=".game">Game</button>
-		    				        <button type="button" class="btn btn-default" data-filter=".app">App</button>
-		    			        </div>
-		    		        </div>	<div class="row">
-		    			        <div class="isotope" id="port-items">
-		    				        <div class="col-md-4 col-sm-6 col-xs-6 element-item web" data-category="web">
-		    					        <img class="img-responsive" src="img/web-design-1.jpg" >
-		    				        </div>
-		    				        <div class="col-md-4 col-sm-6 col-xs-6 element-item game" data-category="game">
-		    					        <img class="img-responsive" src="img/game-2.jpg">
-		    				        </div>
-		    				        <div class="col-md-4 col-sm-6 col-xs-6 element-item app" data-category="app">
-		    					        <img class="img-responsive" src="img/app-1.jpg">
-		    				        </div>
-		    				        <div class="col-md-4 col-sm-6 col-xs-6 element-item web" data-category="web">
-		    					        <img class="img-responsive" src="img/web-design-2.jpg">
-		    				        </div>
-		    				        <div class="col-md-4 col-sm-6 col-xs-6 element-item game" data-category="game">
-		    					        <img class="img-responsive" src="img/game-1.jpg">
-		    				        </div>
-		    				        <div class="col-md-4 col-sm-6 col-xs-6 element-item app" data-category="app">
-		    					        <img class="img-responsive" src="img/app-2.jpg">
-		    				        </div>
-		    				        <div class="col-md-4 col-sm-6 col-xs-6 element-item web" data-category="web">
-		    					        <img class="img-responsive" src="img/web-design-3.jpg" >
-		    				        </div>
-		    				        <div class="col-md-4 col-sm-6 col-xs-6 element-item game" data-category="game">
-		    					        <img class="img-responsive" src="img/game-3.jpg">
-		    				        </div>
-		    				        <div class="col-md-4 col-sm-6 col-xs-6 element-item app" data-category="app">
-		    					        <img class="img-responsive" src="img/app-3.jpg">
-		    				        </div>
-		    			        </div>	</div>	</div>	</div>	</section>
-                <section id="price_table" style="display: none;">
-	    	        <div class="container">
-	    		        <div class="row text-center" id="heading">
-	    			        <div class="col-md-6 col-md-offset-3" id="heading-text">
-	        			        <h3>Price Table</h3>
-	                	        <p>So flexible, More comfortable</p>
-	                	        <hr class= "full">
-	                	        <br/>
-	        		        </div>
-	    		        </div>	<div class="row main_content">
-	    			        <ul class="price-table-chart">
-                                <li>
-		                            <a href="#">
-		                                <strong>Free</strong>
-		                                <span class="price_table-description">1 Website</span> 
-		                                <span class="price_table-description">1 Year Updates</span> 
-		                                <span class="price_table-description">No Email Support</span>
-		                                <big class="price_table-price">$0</big>
-		                                <span class="price_table-button">Buy Now</span>
-		                            </a>
-		                        </li>
-		            
-		                        <li>
-		                            <a href="#">
-		                                <strong>Business</strong>
-		                                <span class="price_table-description">Unlimited Websites</span> 
-		                                <span class="price_table-description">1 Year Updates</span> 
-		                                <span class="price_table-description">1 Year Email Support</span>
-		                                <big class="price_table-price">$90</big>
-		                                <span class="price_table-button">Buy Now</span>
-		                            </a>
-		                        </li>
-		            
-		                        <li>
-		                            <a href="#">
-		                                <strong>Premium</strong>
-		                                <span class="price_table-description">Unlimited Websites</span> 
-		                                <span class="price_table-description">Lifetime Updates</span> 
-		                                <span class="price_table-description">Lifetime Email Support</span>
-		                                <big class="price_table-price">$190</big>
-		                                <span class="price_table-button">Buy Now</span>
-		                            </a>
-		                        </li>
-		                    </ul>
-	    		        </div>	</div>	</section>
-                <section id="blog" style="display: none;">
-	    	        <div class="container">
-	    		        <div class="row text-center" id="heading">
-	    			        <div class= "bg-image">
-		    			        <div class= "col-md-6 col-md-offset-3" id= "heading-text">
-		        			        <h3>Our Blog</h3>
-		                	        <p>Sharing knowledge, Accepting challenge.</p>
-		                	        <hr class= "full">
-		                	        <br/>
-		        		        </div>
-		        	        </div>
-	    		        </div>
-		    	        <div class= "row post">
-		    		        <div class= "main_content">
-		    			        <div class= "post-thumbnail col-md-5">
-		    				        <div class= "frame">
-		    					        <div class="post-format">
-		    						        <span class="icon-picture">
-		    							        <i class= "fa fa-laptop"></i>
-		    						        </span>
-		    					        </div>
-		    					        <a href="#"><img class= "img-responsive" src="img/design1.png" alt=""/></a>
-		    				        </div>
-		    				        <img class="hidden-xs post-shadow" src="img/post-shadow.png" alt=""/>
-		    			        </div>
-		    			        <div class="post-excerpt col-md-7">
-		    				        <h2 class="title"><a href="#">FLAT & MODERN TREND DESIGN</a></h2>
-		    				        <div class="line-dotted"></div>
-		    				        <p>
-		    					        Diur apelligh to luriem rorde ist thuir quire contears foresa irmde narelair muiers lirguen luirem joires porfelas wateir ogespear pesae. Irmde gues narelair muiers lirguen luirem joires porf wateir ogeepear pesae. Diur tol apelligh to luriem rorde ist thuir quire contears foresa irmde narelair muiers lirguen luirem joires porfelas quie wateir ogespear pesae. Irmde gues narelair muiers lirguen luirem joires porf wateir ogeepear pesae.
-		    					        <a href="#">...Read more</a>
-		    				        </p> 
-		    				        <div class="line-dotted"></div>
-		    				        <p class="meta">
-		    					        <strong>Date:</strong> 14/February/2013 <strong>By:</strong> Zyanya Peredo <strong>In: </strong><a href="#">Photography</a>, <a href="#">Print</a>, <a href="#">Design</a>
-		    				        </p>
-		    				        <div class= "line-dotted"></div>
-		    				        <div class= "post-share">
-		    					        <p>Share this post:</p>
-		    					        <ul>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Contact with Facebook" class= "team-facebook">
-					        				        <i class="fa fa-facebook"></i>
-					        			        </a>
-		    						        </li>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Contact with Twitter" class="team-twitter">
-					        				        <i class="fa fa-twitter"></i>
-					        			        </a>
-		    						        </li>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Contact with Google-plus" class="google-plus">
-					        				        <i class="fa fa-google-plus"></i>
-					        			        </a>
-		    						        </li>
-		    					        </ul>	
-		    				        </div>
-		    			        </div>
-		    		        </div>
-		    	        </div>
-		    	        <div class="row post">
-		    		        <div class="main_content">
-		    			        <div class="post-thumbnail col-md-5">
-		    				        <div class="frame">
-		    					        <div class="post-format image">
-		    						        <span class="icon-facetime-video">
-		    							        <i class="fa fa-video-camera"></i>
-		    						        </span>
-		    					        </div>
-		    					        <div class="vimeo-video" rel="" data-width="500" data-height="400">
-		    						        <iframe width="420" height="315" src="//www.youtube.com/embed/DN__D5ixme0" frameborder="0" allowfullscreen></iframe>
-		    					        </div>
-		    				        </div>
-		    				        <img class="hidden-xs post-shadow" src="img/post-shadow.png" alt=""/>
-		    			        </div>
-		    			        <div class="post-excerpt col-md-7">
-		    				        <h2 class="title">
-		    					        <a href="#">Make up forever - tres vichy</a>
-		    				        </h2>
-		    				        <div class="line-dotted">
-		    				        </div>
-		    				        <p>
-		    					        Diur apelligh to luriem rorde ist thuir quire contears foresa irmde narelair muiers lirguen luirem joires porfelas wateir ogespear pesae. Irmde gues narelair muiers lirguen luirem joires porf wateir ogeepear pesae. Diur tol apelligh to luriem rorde ist thuir quire contears foresa irmde narelair muiers lirguen luirem joires porfelas quie wateir ogespear pesae. Irmde gues narelair muiers lirguen luirem joires porf wateir ogeepear pesae.
-		    					        <a href="#">...Read more</a>
-		    				        </p> 
-		    				        <div class="line-dotted"></div>
-		    				        <p class="meta"><strong>Date: </strong>14/February/2013 <strong>By: </strong>Zyanya Peredo <strong>In: </strong><a href="#">Photography</a>, <a href="#">Print</a>, <a href="#">Design</a>
-		    				        </p>
-		    				        <div class="line-dotted"></div>
-		    				        <div class= "post-share">
-		    					        <p>Share this post:</p>
-		    					        <ul>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Contact with Facebook" class= "team-facebook">
-					        				        <i class="fa fa-facebook"></i>
-					        			        </a>
-		    						        </li>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Contact with Twitter" class="team-twitter">
-					        				        <i class="fa fa-twitter"></i>
-					        			        </a>
-		    						        </li>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Contact with Google-plus" class="google-plus">
-					        				        <i class="fa fa-google-plus"></i>
-					        			        </a>
-		    						        </li>
-		    					        </ul>	
-		    				        </div>
-		    			        </div>
-		    		        </div>
-		    	        </div>
-		    	        <div class="row post">
-		    		        <div class="main_content">
-		    			        <div class="post-thumbnail col-md-5">
-		    				        <div class="frame">
-		    					        <div class="post-format quote">
-		    							        <span class="icon-camera-retro">
-		    							        <i class= "fa fa-star"></i>
-		    						        </span>
-		    					        </div>
-		    					        <a href="#"><img class= "img-responsive" src="img/blog3.png" alt=""/></a>
-		    				        </div>
-		    				        <img class="hidden-xs post-shadow" src="img/post-shadow.png" alt=""/>
-		    			        </div>
-		    			        <div class="post-excerpt col-md-7">
-		    				        <h2 class="title">
-		    					        <a href="#">Make up forever - Make your web page beautiful.</a>
-		    				        </h2>
-		    				        <div class="line-dotted"></div>
-		    				        <p>
-		    					        Diur apelligh to luriem rorde ist thuir quire contears foresa irmde narelair muiers lirguen luirem joires porfelas wateir ogespear pesae. Irmde gues narelair muiers lirguen luirem joires porf wateir ogeepear pesae.
-		    					        <a href="#">...Read more</a>
-		    				        </p> 
-		    				        <div class="line-dotted"></div>
-		    				        <p class="meta"><strong>Date: </strong>14/February/2013 <strong>By: </strong>Zyanya Peredo<strong>In: </strong><a href="#">Photography</a>, <a href="#">Print</a>, <a href="#">Design</a>
-		    				        </p>
-		    				        <div class= "line-dotted"></div>
-		    				        <div class= "post-share">
-		    					        <p>Share this post:</p>
-		    					        <ul>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Share in Facebook" class="facebook"><i class="fa fa-facebook"></i></a>
-		    						        </li>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Share in Twitter" class="twitter"><i class="fa fa-twitter"></i></a>
-		    						        </li>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Share in Google +" class="google-plus">
-					        				        <i class="fa fa-google-plus"></i>
-					        			        </a>
-		    						        </li>
-		    					        </ul>	
-		    				        </div>
-		    			        </div>
-		    		        </div>
-		    	        </div>
-		    	        <div class="row post">
-		    		        <div class="main_content">
-		    			        <div class="post-thumbnail col-md-5">
-		    				        <div class="frame">
-		    					        <div class="post-format gallery">
-		    						        <span class="icon-quote-left">
-		    							        <i class= "fa fa-bookmark"></i>
-		    						        </span>
-		    					        </div>
-		    					        <a href="#"><img class= "img-responsive" src="img/global_focus.jpg" alt=""/></a>
-		    				        </div>
-		    				        <img class="hidden-xs post-shadow" src="img/post-shadow.png" alt=""/>
-		    			        </div>
-		    			        <div class="post-excerpt col-md-7">
-		    				        <h2 class="title">
-		    					        <a href="#">The most beautiful quotes ever</a>
-		    				        </h2>
-		    				        <div class="line-dotted"></div>
-		    				        <p>
-		    					        Diur apelligh to luriem rorde ist thuir quire contears foresa irmde narelair muiers lirguen luirem joires porfelas wateir ogespear pesae. Irmde gues narelair muiers lirguen luirem joires porf wateir ogeepear pesae. Diur tol apelligh to luriem rorde ist thuir quire contears foresa irmde narelair muiers lirguen luirem joires porfelas quie wateir ogespear pesae. Irmde gues narelair muiers lirguen luirem joires porf wateir ogeepear pesae.
-		    					        <a href="#">...Read more</a>
-		    				        </p> 
-		    				        <div class="line-dotted"></div>
-		    				        <p class="meta"><strong>Date:</strong> 14/February/2013 <strong>By:</strong> Zyanya Peredo <strong>In:</strong> <a href="#">Photography</a>, <a href="#">Print</a>, <a href="#">Design</a>
-		    				        </p>
-		    				        <div class= "line-dotted"></div>
-		    				        <div class= "post-share">
-		    					        <p>Share this post:</p>
-		    					        <ul>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Share in Facebook" class="facebook"><i class="fa fa-facebook"></i></a>
-		    						        </li>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Share in Twitter" class="twitter"><i class="fa fa-twitter"></i></a>
-		    						        </li>
-		    						        <li>
-		    							        <a href="#" data-toggle="tooltip" title="Share in Google +" class="google-plus">
-					        				        <i class="fa fa-google-plus"></i>
-					        			        </a>
-		    						        </li>
-		    					        </ul>	
-		    				        </div>
-		    			        </div>
-		    		        </div>
-		    	        </div>
-	    		        <div class= "row">
-	    			        <div class= "col-md-6 col-md-offset-3 text-center">
-	    				        <ul class="pagination">
-							        <li class="disabled"><a href="#">>></a></li>
-							        <li class="active"><a href="#">1 <span class="sr-only">(current)</span></a></li>
-						  	        <li><a href="#">2</a></li>
-						  	        <li><a href="#">3</a></li>
-						  	        <li><a href="#">4</a></li>
-						  	        <li><a href="#">5</a></li>
-						  	        <li><a href="#">>></a></li>
-						        </ul>
-	    			        </div>
-	    		        </div>
-                    </div>	</section>
-                <section id= "testimonial" style="display: none;">
-	    	        <div class= "container">
-	    		        <div class= "row text-center" id= "heading">
-	    			        <div class= "bg-image col-md-12">
-	    				        <div class= "col-md-6 col-md-offset-3" id= "heading-text">
-		        			        <h3>Testimonials</h3>
-		                	        <p>Their satisfication, Our inspiration.</p>
-		                	        <hr class= "full">
-		                	        <br/>
-		        		        </div>
-	    			        </div>
-	    		        </div>
-	    		        <div class= "row main_content">
-	    			        <div class= "col-md-6 col-md-offset-3">
-	    				        <div id="client-speech" class="owl-carousel owl-theme">
-							        <div class="item">
-								        <div class= "row">
-									        <div class= "col-md-6 col-md-offset-3">
-										        <img class= "img-circle img-responsive center-block" src="img/client1.png">
-									        </div>	
-									        <div class= "col-md-12">
-										        <p class= "client-comment text-center">
-											        When you form a team, why do you try to form a team? Because teamwork builds trust and trust builds speed.
-										        </p>
-									        </div>
-								        </div>
-								        <div class= "row text-center">
-									        <p class= "client-name text-center"> ----- Noona Nuengthida Sophon</p>
-								        </div>
-							        </div>
-							        <div class="item">
-								        <div class= "row">
-									        <div class= "col-md-6 col-md-offset-3">
-										        <img class= "img-circle img-responsive center-block" src="img/client2.jpg">
-									        </div>
-									        <div class= "col-md-12">
-										        <p class= "client-comment text-center">
-											        I am constantly being asked about individuals. The only way to win is as a team. Football is not about one or two or three star players.
-										        </p>
-									        </div>
-								        </div>
-								        <div class= "row text-center">
-									        <p class= "client-name">-----Md. Aminul Islam Bhuiyan</p>
-								        </div>
-							        </div>
-							        <div class="item">
-								        <div class= "row">
-									        <div class= "col-md-6 col-md-offset-3">
-										        <img class= "img-circle img-responsive center-block" src="img/client3.png">
-									        </div>
-									        <div class="col-md-12">
-										        <p class= "client-comment text-center">
-											        Individual commitment to a group effort- that is what makes a team work, a company work, a society work, a civilisation work.
-										        </p>
-									        </div>
-								        </div>
-								        <div class= "row text-center">
-									        <p class= "client-name">-----  Jenifar Pink</p>
-								        </div>
-							        </div>
-						        </div>
-	    			        </div>
-	    		        </div>
-	    	        </div>	
-	            </section>	<section id= "contact">
-	    	<div class= "container">
-				<div class="row text-center" id= "heading">
-					<div class= "bg-image">
-						<div class= "col-lg-6 col-lg-offset-3 share-text" id= "heading-text">
-							<h3 class="text-center">Stay Connected</h3>
-		                	<p>We want to connect people like you.</p>
-		                	<hr class= "full">
-		                	<br/>
-						</div>
-					</div>
-				</div>
-				<div class= "row text-center main_content">
-					<div class= "col-md-6 col-md-offset-3 text-center" style="display: none;">
-						<form method="post" action="#">
-							<div class= "form">
-								<div class="input-group margin-bottom-sm">
-	  								<span class="input-group-addon">
-	  									<i class="fa fa-user fa-fw"></i>
-	  								</span>
-								 	<input class="form-control" type="text" placeholder="Name" required>
-								</div>
-								<div class="input-group margin-bottom-sm">
-	  								<span class="input-group-addon">
-	  									<i class="fa fa-envelope-o fa-fw"></i>
-	  								</span>
-								 	<input class="form-control" type="text" placeholder="Email address" required>
-								</div>
-								<div class="input-group margin-bottom-sm">
-	  								<span class="input-group-addon">
-	  									<i class="fa fa-tags fa-fw"></i>
-	  								</span>
-								 	<input class="form-control" type="text" placeholder="Subject">
-								</div>
-							</div>
-							<div class="input-group margin-bottom-sm">
-									<span class="input-group-addon">
-										<i class="fa fa-comment-o fa-fw"></i>
-									</span>
-								<textarea class="form-control" rows="6" type= "text" placeholder="Your Message" required></textarea>
-							</div>
-							<input class="btn btn-primary send" type="submit" value="Send Message">
-						</form>
-					</div>	
-				</div>
-				<div class="row">
-					<div class="col-md-6 col-md-offset-3 text-center contact-tile" style="margin-top: 20px;">
-                        <div class="row">
-                            <div class="col-sm-6">
-                                <i class="fa fa-envelope fa-3x" style="color: #1abc9c;"></i>
-                                <h4 style="margin-top: 10px;">Email Us</h4>
-                                <p><a href="mailto:info@quintechs.com">info@quintechs.com</a></p>
-                            </div>
-                            <div class="col-sm-6">
-                                <i class="fa fa-linkedin-square fa-3x" style="color: #0077B5;"></i> <h4 style="margin-top: 10px;">LinkedIn Profile</h4>
-                                <p><a href="https://www.linkedin.com/company/quintechs/" target="_blank">Connect with us</a></p> </div>
-                            <div class="col-sm-12" style="margin-top: 20px;">
-    							<i class="fa fa-map-marker fa-3x" style="color: #FF5733;"></i>
-    							<h4 style="margin-top: 10px;">Office Locations</h4>
-    							<p>
-        						<strong>Jordan:</strong><br>
-        							1st Floor, Khalda Center, Amir Ibn Malik St., Amman
-    							</p>
-    							<p>
-        							<strong>USA:</strong><br>
-        							21263 Long View, Frankfort, IL 60423, USA
-    							</p>
-							</div>
-                        </div>
-					</div>
-					<div class= "col-md-6 col-md-offset-3 text-center" style="display: none;">
-						<ul class="socials-icons">
-							<li>
-								<a href="#" data-toggle="tooltip" title="Share in Facebook" class="facebook"><i class="fa fa-facebook"></i></a>
-							</li>
-							<li>
-								<a href="#" data-toggle="tooltip" title="Share in Twitter" class="twitter"><i class="fa fa-twitter"></i></a>
-							</li>
-							<li>
-								<a href="#" data-toggle="tooltip" title="Share in Google +" class="google-plus"><i class="fa fa-google-plus"></i></a>
-							</li>
-							<li>
-								<a href="#" data-toggle="tooltip" title="Share in Instagram" class="instagram"><i class="fa fa-instagram"></i></a>
-							</li>
-							<li>
-								<a href="#" data-toggle="tooltip" title="Connect with Skype" class="skype"><i class="fa fa-skype"></i></a>
-							</li>
-						</ul>
-					</div>
-				</div>
-			</div>
-	    </section>	
-			<style>
-/* 1. Default state: Dimmed gray color for both social icons (slightly lighter than text color) */
-.social-icons-footer a {
-    color: #888 !important; /* Dimmed gray color for effect */
-    transition: color 0.3s ease; /* Smooth transition for hover effect */
-}
+<button class="demo-fab" type="button" data-open-demo>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z"/></svg>
+  Request a demo
+</button>
 
-/* 2. Hover state: Social Icons (LinkedIn Blue & Microsoft Blue) */
-.social-icons-footer a[title="LinkedIn Profile"]:hover {
-    color: #0077B5 !important; 
-}
-.social-icons-footer a[title="Microsoft Partner Profile"]:hover {
-    color: #0078D7 !important; 
-}
-
-/* 3. Hover state: All Footer Links (Links section and Email/Phone links) - Changes link color to White */
-.col-md-3 ul a:hover,
-.col-md-3 p a:hover {
-    color: #fff !important; 
-}
-</style>
-
-<section id= "footer" class= "main-footer">
-    <div class="container">
-        <div class="row" style="padding-top: 30px; padding-bottom: 30px; text-align: left;">
-            
-            <div class="col-md-6 col-sm-12">
-                <h3 style="color: #f0f0f0; margin-top: 0; margin-bottom: 20px; font-size: 20px;">Quintechs Information Technology</h3>
-                
-                <p style="color: #777; margin-bottom: 25px; font-size: 14px;">
-                    We are dedicated Microsoft Partners, delivering innovative solutions in Information Technology, Dynamics 365, Power Platform, and Cloud Services to drive digital success for businesses globally.
-                </p>
-                <div class="social-icons-footer" style="display: flex; align-items: center;">
-                    <a href="https://www.linkedin.com/company/quintechs/" target="_blank" style="font-size: 24px; margin-right: 15px; display: inline-block; line-height: 1;" data-toggle="tooltip" title="LinkedIn Profile">
-                        <i class="fa fa-linkedin"></i>
-                    </a>
-                    
-                    <a href="https://marketplace.microsoft.com/en-us/marketplace/partner-dir/2f887acf-d89c-4740-bc62-e2f9807ab0a8/overview" target="_blank" style="font-size: 24px; margin-right: 15px; display: inline-block; line-height: 1;" data-toggle="tooltip" title="Microsoft Partner Profile">
-                        <i class="fa fa-windows"></i>
-                    </a>
-                </div>
-            </div>
-            
-            <div class="col-md-3 col-sm-12" style="padding-left: 30px;">
-                <h3 style="color: #f0f0f0; margin-top: 0; margin-bottom: 20px; font-size: 20px;">Contact Information</h3>
-                
-                <p style="color: #777; margin-bottom: 15px; font-size: 14px;">
-                    <i class="fa fa-map-marker" style="margin-right: 10px; color: #FF5733;"></i>
-                    Khalda Center, Amir Ibn Malik St., Amman, Jordan
-                </p>
-                
-                <p style="color: #777; margin-bottom: 15px; font-size: 14px;">
-                    <i class="fa fa-phone" style="margin-right: 10px; color: #3498db;"></i>
-                    <a href="tel:+962797226030" style="color: #777; text-decoration: none; display: inline;">+962 79722 6030</a>
-                </p>
-
-                <p style="color: #777; font-size: 14px;">
-                    <i class="fa fa-envelope-o" style="margin-right: 10px; color: #1abc9c;"></i>
-                    <a href="mailto:info@quintechs.com" style="color: #777; text-decoration: none; display: inline; font-size: 14px;">info@quintechs.com</a>
-                </p>
-            </div>
-
-            <div class="col-md-3 col-sm-12" style="padding-left: 30px;">
-                <h3 style="color: #f0f0f0; margin-top: 0; margin-bottom: 20px; font-size: 20px;">Links</h3>
-                <ul style="padding: 0; list-style-type: none;">
-                    <li style="display: block !important; margin-bottom: 5px;"><a href="#about" style="color: #777; text-decoration: none; display: block; font-size: 14px;">About Us</a></li>
-                    <li style="display: block !important; margin-bottom: 5px;"><a href="#our_service" style="color: #777; text-decoration: none; display: block; font-size: 14px;">Our Services</a></li>
-                    <li style="display: block !important; margin-bottom: 5px;"><a href="#our_products" style="color: #777; text-decoration: none; display: block; font-size: 14px;">Our Products</a></li>
-                    <li style="display: block !important; margin-bottom: 5px;"><a href="#team" style="color: #777; text-decoration: none; display: block; font-size: 14px;">Technologies</a></li>
-                    <li style="display: block !important; margin-bottom: 5px;"><a href="#contact" style="color: #777; text-decoration: none; display: block; font-size: 14px;">Contact Us</a></li>
-                    <li style="display: block !important; margin-bottom: 5px;"><a href="privacy.html" style="color: #777; text-decoration: none; display: block; font-size: 14px;">Privacy Policy</a></li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    
-    <div class= "row" style="border-top: 1px solid #333; padding-top: 15px; padding-bottom: 5px; margin-left: 0; margin-right: 0;">
-        <div class= "col-xs-12 copyright text-center">
-            <p style="color: #777; margin-bottom: 5px; font-size: 14px;">
-                Copyright &copy;2025. All rights reserved.
-            </p>
-            <p style="color: #777; font-size: 14px;">
-                جميع الحقوق محفوظة &copy;2025 لدى شركة الحلول الكبرى لتكنولوجيا المعلومات ذات مسؤولية محدودة
-            </p>
-        </div>
-    </div>
-</section>
-		<script>
-			$(document).ready(function() {
-  				$("#client-speech").owlCarousel({
-  					autoPlay: 3000,
-      				navigation : false, // Show next and prev buttons
-      				slideSpeed : 700,
-      				paginationSpeed : 1000,
-      				singleItem:true
-  				});
-			});
-		</script>
-		<script>
- 			// Removed: new WOW().init();
-            // This line disables the WOW.js library, which handles scroll-based animations
-		</script>
-		<script>
-			$( function() {
-				  // init Isotope
-			  	var $container = $('.isotope').isotope
-			  	({
-				    itemSelector: '.element-item',
-				    layoutMode: 'fitRows'
-			  	});
-
-
-  				// bind filter button click
-  				$('#filters').on( 'click', 'button', function() 
-  				{
-				    var filterValue = $( this ).attr('data-filter');
-				    // use filterFn if matches value
-				    $container.isotope({ filter: filterValue });
-				 });
-  
-			  // change is-checked class on buttons
-			  	$('.button-group').each( function( i, buttonGroup ) 
-			  	{
-			    	var $buttonGroup = $( buttonGroup );
-			    	$($buttonGroup).on( 'click', 'button', function() 
-			    	{
-			      		$buttonGroup.find('.is-checked').removeClass('is-checked');
-			      		$( this ).addClass('is-checked');
-			    	});
-			  	});
-			  
-			});
-		</script>
-        <script src="js/jquery-ui-1.10.3.min.js"></script>
-        <script src="js/jquery.knob.js"></script>
-        <script src="js/daterangepicker.js"></script>
-        <script src="js/bootstrap3-wysihtml5.all.min.js"></script>
-        <script src="js/dashboard.js"></script>
-        <style>
-#msFormModal {
-  display:none;
-  position:fixed;
-  top:0;
-  left:0;
-  width:100%;
-  height:100%;
-  background:rgba(0,0,0,0.6);
-  z-index:99999;
-}
-#msFormModal .modal-box {
-  background:#fff;
-  width:90%;
-  max-width:780px;
-  height:85vh;
-  margin:4% auto;
-  border-radius:12px;
-  padding:0;
-  overflow:hidden;
-  animation:fadeIn .25s ease;
-}
-#msFormModal iframe {
-  width:100%;
-  height:100%;
-  border:0;
-}
-.closeMsForm {
-  position:absolute;
-  top:10px;
-  right:20px;
-  font-size:28px;
-  font-weight:bold;
-  cursor:pointer;
-  color:#333;
-  z-index:10;
-}
-@keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
-</style>
-
-<div id="msFormModal">
-  <div class="modal-box">
-    <span class="closeMsForm" onclick="closeMicrosoftForm()">×</span>
-    <iframe src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=z3qIL5zYQEe8YuL5gHqwqNtTzjOAj05AuK3wK7n4tjtUQzg5NUMzREUxQVFDUFdIS1NKVEZaV0M3Si4u&embed=true"></iframe>
+<div class="modal" id="demo-modal" role="dialog" aria-modal="true" aria-label="Request a demo" aria-hidden="true">
+  <div class="modal__box">
+    <button class="modal__close" type="button" aria-label="Close">&times;</button>
+    <iframe title="Demo request form" data-src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=z3qIL5zYQEe8YuL5gHqwqNtTzjOAj05AuK3wK7n4tjtUQzg5NUMzREUxQVFDUFdIS1NKVEZaV0M3Si4u&embed=true" allowfullscreen></iframe>
   </div>
 </div>
 
-<script>
-function openMicrosoftForm(){
-  document.getElementById('msFormModal').style.display='block';
-}
-function closeMicrosoftForm(){
-  document.getElementById('msFormModal').style.display='none';
-}
-window.onclick=function(e){
-  if(e.target==document.getElementById('msFormModal')) closeMicrosoftForm();
-}
-</script>
-
+<script src="js/quintechs.js"></script>
 </body>
-
-<style>
-  .demo-btn {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    background: linear-gradient(135deg, #0078D7, #00AEEF);
-    color: #fff;
-    padding: 15px 28px;
-    font-size: 18px;
-    font-weight: bold;
-    border-radius: 50px;
-    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
-    transition: all 0.3s ease;
-    z-index: 9999;
-  }
-  .demo-btn:hover {
-    transform: scale(1.07);
-    box-shadow: 0 8px 28px rgba(0,0,0,0.3);
-    cursor: pointer;
-  }
-</style>
-
-<style>
-  #demoModal {
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0,0,0,0.6);
-    z-index: 10000;
-  }
-  #demoModal .modal-content {
-    background: #fff;
-    width: 90%;
-    max-width: 500px;
-    margin: 8% auto;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 6px 30px rgba(0,0,0,0.3);
-    animation: fadeIn 0.3s ease;
-  }
-  @keyframes fadeIn { from { opacity:0; transform: scale(0.95);} to {opacity:1; transform: scale(1);} }
-  .close-btn {
-    float: right;
-    font-size: 22px;
-    font-weight: bold;
-    cursor: pointer;
-  }
-  .checkbox-group label {
-    display: block;
-    margin-bottom: 5px;
-  }
-</style>
-
-<a href="#" class="demo-btn" onclick="openMicrosoftForm()">Request a Demo</a>
-
-	</body></html>
+</html>
