@@ -446,3 +446,15 @@ body.modal-open{overflow:hidden}
   .page-hero,.hero{background:#fff!important;color:#000!important}
   .page-hero h1,.hero h1{color:#000!important}
 }
+
+/* ---------- utilities (replace former inline styles; required by the CSP) ---------- */
+.u-center{text-align:center}
+.u-mt-04{margin-top:.4rem}
+.u-mt-1{margin-top:1rem}
+.u-mt-16{margin-top:1.6rem}
+.u-mt-18{margin-top:1.8rem}
+.u-mt-2{margin-top:2rem}
+.u-mb-0{margin-bottom:0}
+.u-mb-2{margin-bottom:2rem}
+.u-fs-16{font-size:1.6rem}
+.trust-label{text-align:center;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:1.8rem}
