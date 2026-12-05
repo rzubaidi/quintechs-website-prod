@@ -28,34 +28,40 @@
     });
   }
 
-  /* Demo-request modal (Microsoft Form) */
+  /* Demo-request modal (Microsoft Form) — native <dialog> handles focus trapping and Esc */
   var modal = document.getElementById('demo-modal');
-  var lastFocus = null;
-  function openModal() {
-    if (!modal) return;
-    lastFocus = document.activeElement;
-    modal.classList.add('is-open');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.classList.add('modal-open');
-    var frame = modal.querySelector('iframe');
-    if (frame && !frame.getAttribute('src')) frame.setAttribute('src', frame.dataset.src);
-    var close = modal.querySelector('.modal__close');
-    if (close) close.focus();
+  if (modal && typeof modal.showModal === 'function') {
+    var lastFocus = null;
+    var openModal = function () {
+      if (modal.open) return;
+      lastFocus = document.activeElement;
+      var frame = modal.querySelector('iframe');
+      if (frame && !frame.getAttribute('src')) frame.setAttribute('src', frame.dataset.src);
+      modal.showModal();
+      document.body.classList.add('modal-open');
+      var close = modal.querySelector('.modal__close');
+      if (close) close.focus();
+    };
+    modal.addEventListener('close', function () {
+      document.body.classList.remove('modal-open');
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    });
+    document.addEventListener('click', function (e) {
+      if (e.target.closest('[data-open-demo]')) { e.preventDefault(); openModal(); }
+      else if (e.target.closest('.modal__close') || e.target === modal) modal.close();
+    });
+  } else {
+    /* Very old browsers: fall back to opening the form in a new tab */
+    document.addEventListener('click', function (e) {
+      var trigger = e.target.closest('[data-open-demo]');
+      var frame = modal && modal.querySelector('iframe');
+      if (trigger && frame) { e.preventDefault(); window.open(frame.dataset.src, '_blank', 'noopener'); }
+    });
   }
-  function closeModal() {
-    if (!modal) return;
-    modal.classList.remove('is-open');
-    modal.setAttribute('aria-hidden', 'true');
-    document.body.classList.remove('modal-open');
-    if (lastFocus) lastFocus.focus();
-  }
-  document.addEventListener('click', function (e) {
-    if (e.target.closest('[data-open-demo]')) { e.preventDefault(); openModal(); }
-    else if (e.target.closest('.modal__close') || e.target === modal) closeModal();
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) closeModal();
-  });
+
+  /* Keep the copyright year current */
+  var year = String(new Date().getFullYear());
+  document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = year; });
 
   /* Scroll reveal */
   var reveals = document.querySelectorAll('.reveal');
