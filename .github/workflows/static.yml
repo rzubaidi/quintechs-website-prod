@@ -35,11 +35,19 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Keep Claude Code settings off the public site
         run: rm -rf .claude
+      - name: Stage only the files the site serves
+        # The pages, robots.txt, sitemap.xml and the folders that they load from.
+        # Nothing else in the repository is published: add any new top-level
+        # page folder or asset folder here.
+        run: |
+          mkdir -p "$RUNNER_TEMP/site/fonts"
+          cp -R -- *.html robots.txt sitemap.xml css js img "$RUNNER_TEMP/site/"
+          cp -- fonts/*.woff2 "$RUNNER_TEMP/site/fonts/"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          # Upload only the staged site files
+          path: ${{ runner.temp }}/site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
