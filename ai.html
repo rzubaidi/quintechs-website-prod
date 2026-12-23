@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src https://forms.cloud.microsoft https://forms.office.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quintechs &mdash; AI &amp; Agents for Dynamics 365</title>
 <meta name="description" content="Quintechs enables the Copilot agents already included in Dynamics 365 and builds custom agents in Copilot Studio — including MEA Assist, the employee self-service agent for MEA HR and Payroll.">
@@ -15,7 +17,7 @@
 <meta property="og:image" content="https://www.quintechs.com/img/quintechs-logo.png">
 <meta name="twitter:card" content="summary">
 <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/quintechs.css?v=20261211b">
+<link rel="stylesheet" href="css/quintechs.css?v=20261223">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,7 +52,7 @@
       <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; AI &amp; Agents</p>
       <h1>AI agents for Dynamics&nbsp;365</h1>
       <p>Most organisations running Dynamics 365 already pay for AI they have never switched on. We turn that on, then build the agents your own processes need — grounded in your ERP data, inside Microsoft Teams.</p>
-      <div class="btn-row" style="margin-top:1.8rem">
+      <div class="btn-row u-mt-18">
         <a class="btn btn-primary" href="#mea-assist">See MEA Assist</a>
         <a class="btn btn-ghost" href="#" data-open-demo>Request a demo</a>
       </div>
@@ -83,11 +85,11 @@
             <li><strong>Sales Order Agent</strong> &mdash; turns inbound customer emails into quotes and orders</li>
             <li>Every draft goes to a named supervisor for review &mdash; neither agent posts a document on its own</li>
           </ul>
-          <p class="muted" style="font-size:.9rem;margin-top:1.2rem;margin-bottom:0">Most of these are released by Microsoft as production-ready previews, and they consume Copilot Credits. We size that cost with you before anything is enabled.</p>
+          <p class="muted u-fs-09 u-mt-12 u-mb-0">Most of these are released by Microsoft as production-ready previews, and they consume Copilot Credits. We size that cost with you before anything is enabled.</p>
         </article>
       </div>
-      <div class="note" style="margin-top:28px">
-        <p style="margin-bottom:0"><strong>Prerequisites we handle:</strong> Power Platform integration enabled in Lifecycle Services, the required Dynamics 365 apps installed in your Power Platform environment, consumption billing configured, and security roles checked so each agent sees only what it should.</p>
+      <div class="note u-mt-28px">
+        <p class="u-mb-0"><strong>Prerequisites we handle:</strong> Power Platform integration enabled in Lifecycle Services, the required Dynamics 365 apps installed in your Power Platform environment, consumption billing configured, and security roles checked so each agent sees only what it should.</p>
       </div>
     </div>
   </section>
@@ -98,10 +100,10 @@
       <div class="split">
         <div>
           <span class="status status--live">Available now</span>
-          <h2 style="margin-top:1rem">MEA Assist</h2>
+          <h2 class="u-mt-1">MEA Assist</h2>
           <p class="lead">The employee self-service agent for <a href="meahrpayroll.html">MEA HR and Payroll</a>. Employees ask for leave balances, submit requests and get salary certificates in Microsoft Teams &mdash; no portal, no email to HR.</p>
-          <p style="direction:rtl;text-align:right;font-size:1.05rem;color:var(--ink)">المساعد الذكي للموارد البشرية والرواتب</p>
-          <ul class="check-list" style="margin:1.6rem 0">
+          <p class="u-ar">المساعد الذكي للموارد البشرية والرواتب</p>
+          <ul class="check-list u-my-16">
             <li>Check annual leave, sick leave and ticket balances</li>
             <li>Submit leave, return-from-vacation and overtime requests</li>
             <li>Request salary certificates and employment letters</li>
@@ -109,7 +111,7 @@
             <li>Hand over to a human when the question falls outside what it is allowed to do</li>
           </ul>
           <p class="muted">It reads and writes directly in Dynamics 365, respects the same security roles as the user asking, and answers in Arabic or English depending on how it is asked.</p>
-          <div class="btn-row" style="margin-top:1.6rem">
+          <div class="btn-row u-mt-16">
             <a class="btn btn-primary" href="#" data-open-demo>Request a demo</a>
           </div>
         </div>
